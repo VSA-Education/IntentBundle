@@ -17,6 +17,12 @@
         app:layout_constraintTop_toTopOf="parent"
         android:id="@+id/tv"/>
 
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Введите что-нибудь"
+        android:id="@+id/et"/>
+
     <Button
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
